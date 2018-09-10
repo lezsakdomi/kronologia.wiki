@@ -4,12 +4,12 @@
 1. Lépjünk be a _Kvízek_ almenübe! (`List quizzes`)
 2. Görgessünk az oldal aljára és kattintsunk a "+" gombra!
 Ekkor a program egy üres kvíz szerkesztőfelületét mutatja.
-3. Írjunk be egy címet! Az oldal tetjén van egy erre szolgáló beviteli mező
+3. Írjunk be egy címet! Az oldal tetején van egy erre szolgáló beviteli mező
 4. Adjunk hozzá új eseményeket a "+" gomb használatával
 5. Állítsunk be egy kérdést (azaz esemény nevét) és választ (pl. dátum)
-6. A program hozzáadás sorrendjében sorszámozza a az eseményeket. Amennyiben pl. két esemény egyszerre történt, álítsunk be megegyező sorszámot, így a program azok sorrendisége közt nem tesz különbséget.
+6. A program hozzáadás sorrendjében sorszámozza az eseményeket. Amennyiben pl. két esemény egyszerre történt, állítsunk be megegyező sorszámot, így a program azok sorrendisége közt nem tesz különbséget.
 7. Ha további eseményeket szeretnénk felvenni, ugorjunk a 4-es pontra
-8. Ha a sorszámozásra nem figyeltünk, kattinthatunk a "sort" gombra. Ekkor a program sorbarendezi az eseményeket a válaszok alapján, betűrendben (így pl. a következő lesz a sorrend: _1800_, _19. sz._, _1900_)
+8. Ha a sorszámozásra nem figyeltünk, kattinthatunk a "sort" gombra. Ekkor a program sorbarendezi az eseményeket a válaszok alapján, betűrendben (a betűrendes rendezés előnye, hogy így pl. a következő lesz a sorrend: _1800_, _19. sz._, _1900_).
 9. A kvíz elmentéséhez kattintsunk a "new" gombra! **Figyelem! Ha ezt többször tesszük meg, több kvíz jön létre!**
 
 ## Kvíz szerkesztése
@@ -29,7 +29,7 @@ Ekkor a program a kiválasztott kvíz kérdőíves felületét mutatja.
 Ha két esemény közt nem kívánunk konkrét sorrendet meghatározni, állítsunk be azoknak megegyező sorszámot az "Order" mezőben.
 5. Egy teljes ellenőrzés végrehajtásához kattintsunk a "check" gombra!
 A program csak a kitöltött mezőket veszi figyelembe.
-A megjelölt mezőkre rákittintva / egeret rávive a program szövegesen is jelzi, hogy mi a hiba.
+A megjelölt mezőkre rákattintva / kurzort fölé helyezve a program szövegesen is jelzi, hogy mi a hiba.
 6. Ha a sorrend helyes, folytassuk a kitöltést a pontos válaszok megadásával ("Answer" mező), rendszeresen ellenőrizgetve a "check" gombbal.
 
 _Megj.: A programban egyelőre nincs lehetőség részleges állapot elmentésére._
