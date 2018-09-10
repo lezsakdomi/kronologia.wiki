@@ -8,6 +8,7 @@ Ekkor a program egy üres kvíz szerkesztőfelületét mutatja.
 4. Adjunk hozzá új eseményeket a "+" gomb használatával
 5. Állítsunk be egy kérdést (azaz esemény nevét) és választ (pl. dátum)
 6. A program hozzáadás sorrendjében sorszámozza az eseményeket. Amennyiben pl. két esemény egyszerre történt, állítsunk be megegyező sorszámot, így a program azok sorrendisége közt nem tesz különbséget.
+A sorszámozás részletes leírásához lásd a [Kvíz kipróbálása](#kvíz-kipróbálása) szakaszt.
 7. Ha további eseményeket szeretnénk felvenni, ugorjunk a 4-es pontra
 8. Ha a sorszámozásra nem figyeltünk, kattinthatunk a "sort" gombra. Ekkor a program sorbarendezi az eseményeket a válaszok alapján, betűrendben (a betűrendes rendezés előnye, hogy így pl. a következő lesz a sorrend: _1800_, _19. sz._, _1900_).
 9. A kvíz elmentéséhez kattintsunk a "new" gombra! **Figyelem! Ha ezt többször tesszük meg, több kvíz jön létre!**
